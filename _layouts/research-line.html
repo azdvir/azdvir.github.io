@@ -1,0 +1,50 @@
+---
+layout: default
+---
+{%- assign line = site.data.pub_stats.lines | where: "id", page.line | first -%}
+{%- assign pubs = site.data.pubs | where: "line", page.line -%}
+<article class="page container research-line" style="--line-color: {{ line.color }}">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/research/' | relative_url }}">Research</a> <span aria-hidden="true">/</span> {{ line.short }}</nav>
+  <header class="page-header">
+    <h1><span class="line-swatch" aria-hidden="true"></span>{{ line.name }}</h1>
+    <p class="lead">{{ line.summary }}</p>
+  </header>
+
+  <dl class="line-stats">
+    <div><dt>Peer-reviewed papers</dt><dd>{{ line.count }}</dd></div>
+    <div><dt>Journal articles</dt><dd>{{ line.journal }}</dd></div>
+    <div><dt>Conference papers</dt><dd>{{ line.conference }}</dd></div>
+    <div><dt>Student first author</dt><dd>{{ line.student_first }}</dd></div>
+    {%- if line.first_year %}<div><dt>Years</dt><dd>{{ line.first_year }}–{{ line.last_year }}</dd></div>{% endif %}
+  </dl>
+
+  <div class="prose line-body">
+    {{ content }}
+  </div>
+
+  {%- if line.venues.size > 0 %}
+  <h2 class="venues-heading">Published in</h2>
+  <ul class="venue-list">
+    {%- for v in line.venues %}<li>{{ v }}</li>{% endfor %}
+  </ul>
+  {%- endif %}
+
+  <section class="pub-section">
+    <div class="section-head">
+      <h2>Papers</h2>
+      <a href="{{ '/publications/' | relative_url }}?line={{ page.line }}">Search these in all publications →</a>
+    </div>
+    <ol class="pub-list">
+      {%- for p in pubs %}{% include pub-item.html p=p %}{% endfor %}
+    </ol>
+  </section>
+
+  {%- assign lines = site.data.pub_stats.lines -%}
+  <nav class="line-nav" aria-label="Other research lines">
+    {%- for l in lines %}
+      {%- if l.id != page.line %}
+      <a href="{{ '/research/' | append: l.id | append: '/' | relative_url }}" style="--line-color: {{ l.color }}"><span class="dot" aria-hidden="true"></span>{{ l.short }}</a>
+      {%- endif %}
+    {%- endfor %}
+  </nav>
+</article>

@@ -1,0 +1,26 @@
+# News items, newest first. Publications are added automatically from papers.bib,
+# so list only other news here. type: award | grant | service | talk | students | security
+- year: 2026
+  type: service
+  text: Joined the editorial board of IEEE Networking Letters.
+- year: 2026
+  type: service
+  text: Guest editor of the IEEE JSTSP special issue on Autonomous and Evolutive Optimization in Networked AI.
+- year: 2026
+  type: security
+  text: Disclosed three vulnerabilities, CVE-2026-30968, CVE-2026-30969 and CVE-2026-30970.
+- year: 2026
+  type: service
+  text: Workshop co-chair of the 6th International Workshop on Smart Computing for Smart Cities at IEEE WoWMoM 2026, and TPC member for IEEE CCNC 2027.
+- year: 2025
+  type: students
+  text: Eyal Berliner completed his Ph.D., co-supervised with Prof. Shraga Shoval.
+- year: 2025
+  type: grant
+  text: New MAFAT research grant on identifying network devices, with Ran Dubin.
+- year: 2025
+  type: talk
+  text: Invited talk at the KIOS Research and Innovation Center of Excellence, Cyprus.
+- year: 2024
+  type: grant
+  text: New Ministry of Innovation, Science and Technology grant on classifying post-quantum encrypted traffic, with Chen Hajaj.

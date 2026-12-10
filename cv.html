@@ -1,0 +1,76 @@
+---
+title: CV
+permalink: /cv/
+layout: default
+description: "Curriculum vitae of Amit Dvir, Associate Professor at Ariel University."
+---
+{%- assign cv = site.data.cv -%}
+{%- assign patents = site.data.pubs | where: "kind", "patent" -%}
+<article class="page container cv">
+  <header class="page-header">
+    <h1>Curriculum vitae</h1>
+    <p class="lead">{{ site.data.profile.title }}, {{ site.data.profile.affiliation }}.
+      <a href="{{ site.data.profile.cv_pdf | relative_url }}">Download the PDF</a>.</p>
+  </header>
+
+  <section><h2>Academic positions</h2>
+    <ul class="cv-list">{% for x in cv.positions %}<li><span class="cv-when">{{ x.year }}</span><span><strong>{{ x.title }}</strong>, {{ x.unit | org_links }}, {{ x.institution }}</span></li>{% endfor %}</ul>
+  </section>
+
+  <section><h2>Education</h2>
+    <ul class="cv-list">
+      {%- for x in cv.education %}<li><span class="cv-when">{{ x.years }}</span><span><strong>{{ x.degree }}</strong>, {{ x.field }}, {{ x.institution }}{% if x.advisor %}. Advisor: {{ x.advisor }}{% endif %}{% if x.thesis %}. <em>{{ x.thesis }}</em>{% endif %}</span></li>{% endfor %}
+      {%- for x in cv.postdoc %}<li><span class="cv-when">{{ x.years }}</span><span><strong>Postdoctoral fellow</strong>, {{ x.unit }}, {{ x.institution }}. Host: {{ x.host }}{% if x.funding %}. {{ x.funding }}{% endif %}</span></li>{% endfor %}
+    </ul>
+  </section>
+
+  <section><h2>Leadership and administration</h2>
+    <ul class="cv-list">{% for x in cv.administration %}<li><span class="cv-when">{{ x.years }}</span><span>{{ x.role | org_links }}, {{ x.institution }}</span></li>{% endfor %}</ul>
+  </section>
+
+  <section id="grants"><h2>Research grants</h2>
+    {% include grants.html %}
+  </section>
+
+  <section><h2>Awards and fellowships</h2>
+    <ul class="cv-list">{% for x in cv.awards %}<li><span class="cv-when">{{ x.year }}</span><span>{{ x.title }}, {{ x.institution }}</span></li>{% endfor %}</ul>
+  </section>
+
+  <section><h2>Patents and vulnerabilities</h2>
+    <ul class="cv-list">
+      {%- for p in patents %}<li><span class="cv-when">{{ p.year }}</span><span>{{ p.title }}. {{ p.venue }}</span></li>{% endfor %}
+      <li><span class="cv-when">2026</span><span>Disclosed vulnerabilities: {% for c in cv.cves.ids %}<a href="https://www.cve.org/CVERecord?id={{ c }}">{{ c }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}.
+        {%- if cv.cves.note %} {{ cv.cves.note }}{% endif %}</span></li>
+    </ul>
+  </section>
+
+  <section><h2>Editorial work</h2>
+    <ul class="cv-list">{% for x in cv.editorial %}<li><span class="cv-when">{{ x.year }}</span><span>{{ x.role }}, {{ x.venue }}</span></li>{% endfor %}</ul>
+  </section>
+
+  <section><h2>Conference organisation</h2>
+    <ul class="cv-list">{% for x in cv.organization %}<li><span class="cv-when">{{ x.year }}</span><span>{{ x.role }}, {{ x.venue }}</span></li>{% endfor %}</ul>
+  </section>
+
+  <section><h2>Reviewing</h2>
+    <p><strong>Journals:</strong> {{ cv.reviewing.journals | join: "; " }}.</p>
+    <p><strong>Conferences:</strong> {{ cv.reviewing.conferences | join: "; " }}.</p>
+  </section>
+
+  <section><h2>Teaching</h2>
+    <ul class="cv-list">{% for x in cv.courses %}<li><span class="cv-when">{{ x.years }}</span><span>{{ x.title }}, {{ x.level }}{% if x.unit %}, {{ x.unit | org_links }}{% endif %}, {{ x.institution }}</span></li>{% endfor %}</ul>
+  </section>
+
+  <section><h2>Supervision</h2>
+    <p>{{ site.data.students.alumni.phd.size }} Ph.D. graduates, {{ site.data.students.alumni.msc.size }} M.Sc. graduates and {{ site.data.students.alumni.postdoc.size }} postdoc;
+      currently {{ site.data.students.current.phd.size }} Ph.D. and {{ site.data.students.current.msc.size }} M.Sc. students. <a href="{{ '/lab/' | relative_url }}">See the lab</a>.</p>
+  </section>
+
+  <section><h2>Invited talks</h2>
+    <ul class="cv-list">{% for x in cv.talks %}<li><span class="cv-when">{{ x.year }}</span><span>{{ x.venue }}</span></li>{% endfor %}</ul>
+  </section>
+
+  <section><h2>Professional societies</h2>
+    <ul class="cv-list">{% for x in cv.memberships %}<li><span class="cv-when">{{ x.years }}</span><span>{{ x.society }}</span></li>{% endfor %}</ul>
+  </section>
+</article>

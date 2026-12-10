@@ -1,0 +1,21 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.data.profile.name }}</a>
+    <button class="icon-btn nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      {% include icon.html name="menu" %}
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        {%- for item in site.data.navigation %}
+        {%- assign active = false %}
+        {%- if page.url contains item.url %}{% assign active = true %}{% endif %}
+        <li><a href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    <button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark mode">
+      <span class="icon-sun">{% include icon.html name="sun" %}</span>
+      <span class="icon-moon">{% include icon.html name="moon" %}</span>
+    </button>
+  </div>
+</header>

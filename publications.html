@@ -1,0 +1,68 @@
+---
+title: Publications
+permalink: /publications/
+layout: default
+description: "Journal articles, conference papers, preprints and patents by Amit Dvir, with search and filters."
+---
+{%- assign st = site.data.pub_stats -%}
+{%- assign selected = site.data.pubs | where: "selected", true | sort: "selected_order" -%}
+<article class="page container">
+  <header class="page-header">
+    <h1>Publications</h1>
+    <p class="lead">
+      {{ st.journal }} journal articles and {{ st.conference }} conference papers since {{ st.first_year }},
+      plus preprints, patents and theses. <span class="pub-student">Underlined</span> names are students.
+    </p>
+  </header>
+
+  {%- if selected.size > 0 %}
+  <section class="pub-section" aria-labelledby="selected-heading">
+    <h2 id="selected-heading">Selected publications</h2>
+    <ol class="pub-list pub-list-selected">
+      {%- for p in selected %}{% include pub-item.html p=p prefix="selected-" %}{% endfor %}
+    </ol>
+  </section>
+  {%- endif %}
+
+  <section class="pub-section" aria-labelledby="all-heading">
+    <h2 id="all-heading">All publications</h2>
+
+    <div class="pub-controls" role="search">
+      <label class="visually-hidden" for="pub-search">Search publications</label>
+      <input id="pub-search" type="search" placeholder="Search by title, author or venue" autocomplete="off">
+
+      <div class="chip-row" role="group" aria-label="Research line">
+        <button type="button" class="chip is-active" data-filter="line" data-value="">All lines</button>
+        {%- for l in st.lines %}
+        <button type="button" class="chip" data-filter="line" data-value="{{ l.id }}" style="--line-color: {{ l.color }}">
+          <span class="dot" aria-hidden="true"></span>{{ l.short }} <span class="chip-count">{{ l.all_count }}</span>
+        </button>
+        {%- endfor %}
+      </div>
+
+      <div class="chip-row" role="group" aria-label="Type">
+        <button type="button" class="chip is-active" data-filter="kind" data-value="">All types</button>
+        <button type="button" class="chip" data-filter="kind" data-value="journal">Journals <span class="chip-count">{{ st.journal }}</span></button>
+        <button type="button" class="chip" data-filter="kind" data-value="conference">Conferences <span class="chip-count">{{ st.conference }}</span></button>
+        <button type="button" class="chip" data-filter="kind" data-value="preprint">Preprints <span class="chip-count">{{ st.preprint }}</span></button>
+        <button type="button" class="chip" data-filter="kind" data-value="other">Other <span class="chip-count">{{ st.chapter | plus: st.patent | plus: st.talk | plus: st.thesis | plus: st.editorial }}</span></button>
+        <label class="chip chip-check"><input type="checkbox" id="pub-student"> Student first author</label>
+      </div>
+
+      <p class="pub-count" aria-live="polite"><span id="pub-shown">{{ site.data.pubs.size }}</span> of {{ site.data.pubs.size }} shown</p>
+    </div>
+
+    <div id="pub-years">
+      {%- for y in site.data.pub_years %}
+      <section class="pub-year" data-year="{{ y.year }}">
+        <h3 class="pub-year-heading">{% if y.year > 0 %}{{ y.year }}{% else %}Undated{% endif %}</h3>
+        <ol class="pub-list">
+          {%- for p in y.pubs %}{% include pub-item.html p=p %}{% endfor %}
+        </ol>
+      </section>
+      {%- endfor %}
+    </div>
+    <p id="pub-empty" class="notice" hidden>No publications match these filters.</p>
+  </section>
+</article>
+<script src="{{ '/assets/js/publications.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

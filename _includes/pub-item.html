@@ -1,0 +1,36 @@
+{%- comment -%} One publication. Expects include.p (from site.data.pubs) and include.lines (hash id => line). {%- endcomment -%}
+{%- assign p = include.p -%}
+{%- assign line = site.data.research_lines | where: "id", p.line | first -%}
+<li class="pub" id="{{ include.prefix }}{{ p.key }}" data-line="{{ p.line }}" data-kind="{{ p.kind }}" data-year="{{ p.year }}"
+    data-selected="{{ p.selected }}" data-student="{{ p.student_first }}" data-search="{{ p.search | escape }}"
+    style="--line-color: {{ line.color | default: '#94a3b8' }}">
+  <div class="pub-main">
+    <p class="pub-title">
+      {%- if p.link != "" %}<a href="{{ p.link }}" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif -%}
+    </p>
+    {%- if p.lang_title != "" %}<p class="pub-lang" lang="he" dir="rtl">{{ p.lang_title }}</p>{% endif %}
+    <p class="pub-authors">
+      {%- for a in p.authors -%}
+        {%- if a.owner -%}<strong>{{ a.display }}</strong>{%- elsif a.student -%}<span class="pub-student" title="Student">{{ a.display }}</span>{%- else -%}{{ a.display }}{%- endif -%}
+        {%- unless forloop.last %}, {% endunless -%}
+      {%- endfor -%}
+    </p>
+    <p class="pub-venue">
+      <span title="{{ p.venue | escape }}">{{ p.venue_short }}</span>
+      {%- if p.volume != "" %}, vol. {{ p.volume }}{% if p.number != "" %}({{ p.number }}){% endif %}{% endif -%}
+      {%- if p.pages != "" %}, {% if p.pages contains "–" %}pp. {% endif %}{{ p.pages }}{% endif -%}
+      {%- if p.year > 0 %}, {{ p.year }}{% endif -%}
+      {%- if p.note != "" and p.kind == "thesis" %}. {{ p.note }}{% endif -%}
+    </p>
+    <p class="pub-badges">
+      <span class="badge badge-line">{{ line.short }}</span>
+      <span class="badge">{{ p.kind_label }}</span>
+      {%- if p.status == "in press" or p.status == "accepted" or p.status == "submitted" %}<span class="badge badge-status">{{ p.status_label }}</span>{% endif -%}
+      {%- if p.core != "" %}<span class="badge badge-rank" title="CORE conference ranking">CORE {{ p.core }}</span>{% endif -%}
+      {%- if p.quartile != "" %}<span class="badge badge-rank" title="Journal quartile">{{ p.quartile }}</span>{% endif -%}
+      {%- if p.language == "hebrew" %}<span class="badge">Hebrew</span>{% endif -%}
+      {%- if p.student_first %}<span class="badge badge-student">Student first author</span>{% endif -%}
+      {%- if p.selected %}<span class="badge badge-selected">Selected</span>{% endif -%}
+    </p>
+  </div>
+</li>

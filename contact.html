@@ -1,0 +1,40 @@
+---
+title: Contact
+permalink: /contact/
+layout: default
+description: "How to contact Amit Dvir at Ariel University."
+---
+{%- assign p = site.data.profile -%}
+<article class="page container">
+  <header class="page-header">
+    <h1>Contact</h1>
+    <p class="lead">The best way to reach me is by email.</p>
+  </header>
+  <div class="line-cards">
+    <div class="line-card">
+      <h3>Email</h3>
+      <p><a href="mailto:{{ p.email }}">{{ p.email }}</a></p>
+    </div>
+    <div class="line-card">
+      <h3>Phone</h3>
+      <p><a href="tel:{{ site.data.cv.contact.phone_work | remove: '-' }}">{{ site.data.cv.contact.phone_work }}</a></p>
+    </div>
+    <div class="line-card">
+      <h3>Address</h3>
+      <p><a href="{{ p.department_url }}">Department of Computer and Software Engineering</a><br>Ariel University, Ariel, Israel</p>
+    </div>
+  </div>
+
+  <section class="pub-section">
+    <h2>Profiles</h2>
+    <ul class="venue-list">
+      {%- for l in p.links %}{% unless l.icon == "email" %}<li><a href="{{ l.url | relative_url }}">{{ l.name }}</a></li>{% endunless %}{% endfor %}
+    </ul>
+  </section>
+
+  <section class="pub-section">
+    <h2>Working together</h2>
+    <p><strong>Prospective students:</strong> see the <a href="{{ '/lab/' | relative_url }}#join">open topics</a> and email me with your CV and grades.</p>
+    <p><strong>Industry and research partners:</strong> the lab works with companies and national programmes on encrypted traffic, network security and quality of experience. Email me to discuss a project.</p>
+  </section>
+</article>

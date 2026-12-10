@@ -1,0 +1,39 @@
+# Supervised research students, from the CV of December 2026.
+# Used by the Lab page (stage 4). Add new students at the top of each list.
+
+current:
+  phd:
+    - { name: Zohar Fine, since: 2025, topic: Attacks on LAN, co_supervisor: Ron Hirschprung }
+    - { name: Yedidel Louck, since: 2025, topic: Attacks on AI agents, co_supervisor: Ariel Stulman (JCT) }
+    - { name: Natan Dillbary, since: 2024, topic: Encrypted traffic classification using digital signal processing, co_supervisor: Chen Hajaj }
+    - { name: Udi Aharon, since: 2022, topic: API security, co_supervisor: Ran Dubin }
+    - { name: Yehonatan Zion, since: 2022, topic: Classifying GANs, co_supervisor: "Boaz Ben-Moshe, Ran Dubin, Chen Hajaj" }
+  msc:
+    - { name: Shaked Michael, since: 2026, topic: Classifying encrypted website traffic, co_supervisor: Chen Hajaj }
+    - { name: Lior Brown, since: 2026, topic: "Salsa2squid: a distributed caching algorithm" }
+    - { name: Oz Atar, since: 2024, topic: Protocol reverse engineering using smart agents, co_supervisor: Ran Dubin }
+
+alumni:
+  postdoc:
+    - { name: Nadav Schweitzer, year: 2022, institution: Ariel University, co_supervisor: Ariel Stulman (JCT) }
+  phd:
+    - { name: Eyal Berliner, year: 2025, institution: Ariel University, co_supervisor: Shraga Shoval }
+    - { name: Aviram Zilberman, year: 2022, institution: Ariel University, co_supervisor: Yoram Haddad (JCT) }
+    - { name: Or Haim Anidjar, year: 2022, institution: Ariel University, co_supervisor: Chen Hajaj }
+    - { name: Ran Dubin, year: 2017, institution: Ben-Gurion University, co_supervisor: Ofer Hadar }
+  msc:
+    - { name: Matan Klein, year: 2026, institution: Ariel University, co_supervisor: Ran Dubin, topic: Network classification using GNNs }
+    - { name: Adi Lichy, year: 2024, institution: Ariel University, co_supervisor: Chen Hajaj }
+    - { name: Porat Aharon, year: 2023, institution: Ariel University, co_supervisor: Chen Hajaj }
+    - { name: Ofek Bader, year: 2022, institution: Ariel University, co_supervisor: Chen Hajaj }
+    - { name: Saimon Lankri, year: 2022, institution: Ariel University, topic: Estimating QoE from encrypted traffic }
+    - { name: Liad Cohen, year: 2022, institution: Ariel University, co_supervisor: Ariel Stulman (JCT) }
+    - { name: Nitay Hason, year: 2020, institution: Ariel University, co_supervisor: Chen Hajaj }
+    - { name: Nehor Golan, year: 2019, institution: Ariel University, co_supervisor: Mira Gonen }
+    - { name: Ronit Ben Shalom, year: 2018, institution: Ariel University }
+    - { name: Harel Berger, year: 2018, institution: Ariel University }
+    - { name: Aviram Zilberman, year: 2017, institution: Ariel University, co_supervisor: Yoram Haddad (JCT) }
+    - { name: Roi Inbar, year: 2017, institution: Ariel University, co_supervisor: Eran Omri }
+    - { name: Yehonatan Zion, year: 2017, institution: Ariel University, co_supervisor: Ofir Pele }
+    - { name: Jonathan Muehlstein, year: 2017, institution: Ariel University, co_supervisor: Ofir Pele }
+    - { name: Michel Stewart, year: 2016, institution: Louisiana State University, co_supervisor: Rajgopal Kannan }

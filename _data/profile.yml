@@ -1,0 +1,67 @@
+# Personal details shown across the site. Edit here, not in the pages.
+name: Amit Dvir
+# Tagline approved 2026-11-26
+tagline: Machine learning that understands networks, even when the traffic is encrypted.
+title: Associate Professor
+roles:
+  - Head of the Department of Computer and Software Engineering
+  - Head of the Ariel Cyber Innovation Center (ACIC)
+  - Editor, IEEE Networking Letters
+affiliation: Ariel University
+affiliation_url: https://www.ariel.ac.il
+department_url: https://www.ariel.ac.il/wp/cse/
+acic_url: https://www.ariel.ac.il/wp/acic/
+
+# Names that are linked automatically wherever they appear (filter: org_links)
+orgs:
+  - url: https://www.ariel.ac.il/wp/cse/
+    names: [Department of Computer and Software Engineering, Computer and Software Engineering, Computer and Software Eng.]
+  - url: https://www.ariel.ac.il/wp/acic/
+    names: [Ariel Cyber Innovation Center (ACIC), Ariel Cyber Innovation Center, ACIC]
+  - url: https://www.comsoc.org/publications/journals/ieee-lnet
+    names: [IEEE Networking Letters]
+location: Ariel, Israel
+email: amitdv@g.ariel.ac.il
+photo: /assets/img/prof_pic.jpg
+cv_pdf: /assets/pdf/cv.pdf
+
+# Leadership and service cards on the home page. Editorial roles come from the CV (cv.yml, editorial).
+leadership:
+  - role: Head of Department
+    org: Computer and Software Engineering, Ariel University
+    text: Leads the department's academic programmes, faculty and students.
+  - role: Head of ACIC
+    org: Ariel Cyber Innovation Center
+    text: Connects university research in cyber security with industry and national programmes.
+  - role: Editor
+    org: IEEE Networking Letters
+    text: "Also guest editor of the IEEE JSTSP special issue on Autonomous and Evolutive Optimization in Networked AI (2026) and of IET Smart Cities (2022)."
+  - role: Research group lead
+    org: PhD and M.Sc. students
+    text: Supervises research on encrypted traffic, network security and quality of experience.
+
+links:
+  - name: Email
+    icon: email
+    url: mailto:amitdv@g.ariel.ac.il
+  - name: Google Scholar
+    icon: scholar
+    url: https://scholar.google.com/citations?user=S6wdYwIAAAAJ
+  - name: ORCID
+    icon: orcid
+    url: https://orcid.org/0000-0002-3670-0784
+  - name: GitHub
+    icon: github
+    url: https://github.com/azdvir
+  - name: LinkedIn
+    icon: linkedin
+    url: https://www.linkedin.com/in/amit-dvir-b3111b7/
+  - name: CV (PDF)
+    icon: cv
+    url: /assets/pdf/cv.pdf
+
+# Latest LinkedIn post: an RSS feed of the profile (rss.app), read in the browser
+# through rss2json. Same feed as the old site.
+linkedin:
+  profile: https://www.linkedin.com/in/amit-dvir-b3111b7/
+  rss: https://rss.app/feeds/MyCmjZ0TVFeGLzgA.xml

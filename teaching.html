@@ -1,0 +1,41 @@
+---
+title: Teaching
+permalink: /teaching/
+layout: default
+description: "Courses taught by Amit Dvir in communication networks and cyber security."
+---
+{%- assign courses = site.data.cv.courses -%}
+<article class="page container">
+  <header class="page-header">
+    <h1>Teaching</h1>
+    <p class="lead">Undergraduate courses in communication networks and cyber security, at Ariel University and previously at the College of Management Academic Studies.</p>
+  </header>
+
+  <section class="pub-section">
+    <h2>Current courses</h2>
+    <div class="line-cards">
+      {%- for c in courses %}{% if c.years contains "present" %}
+      <div class="line-card">
+        <span class="line-card-bar" aria-hidden="true"></span>
+        <h3>{{ c.title }}</h3>
+        {%- if c.description %}<p>{{ c.description }}</p>{% endif %}
+        <p class="line-card-meta">{{ c.level }}{% if c.unit %}, {{ c.unit | org_links }}{% endif %} · {{ c.institution }} · {{ c.years | replace: "present", "now" }}</p>
+      </div>
+      {%- endif %}{% endfor %}
+    </div>
+  </section>
+
+  <section class="pub-section">
+    <h2>Past courses</h2>
+    <ul class="cv-list">
+      {%- for c in courses %}{% unless c.years contains "present" %}<li><span class="cv-when">{{ c.years }}</span><span><strong>{{ c.title }}</strong>, {{ c.institution }}</span></li>{% endunless %}{% endfor %}
+    </ul>
+  </section>
+
+  <section class="pub-section">
+    <h2>Teaching awards</h2>
+    <ul class="cv-list">
+      {%- for a in site.data.cv.awards %}{% if a.title contains "Lecturer" or a.title contains "Faculty Member" %}<li><span class="cv-when">{{ a.year }}</span><span>{{ a.title }}, {{ a.institution }}</span></li>{% endif %}{% endfor %}
+    </ul>
+  </section>
+</article>

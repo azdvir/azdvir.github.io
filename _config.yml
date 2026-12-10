@@ -1,0 +1,57 @@
+# Site settings
+title: Amit Dvir
+description: >-
+  Associate Professor and Head of the Department of Computer and Software
+  Engineering at Ariel University. Machine learning for networks: encrypted
+  traffic, network security and quality of experience.
+lang: en
+url: https://azdvir.github.io
+baseurl: ""
+author:
+  name: Amit Dvir
+  email: amitdv@g.ariel.ac.il
+
+image: /assets/img/prof_pic.jpg
+logo: /assets/img/prof_pic.jpg
+social:
+  name: Amit Dvir
+  links:
+    - https://scholar.google.com/citations?user=S6wdYwIAAAAJ
+    - https://orcid.org/0000-0002-3670-0784
+    - https://www.linkedin.com/in/amit-dvir-b3111b7/
+    - https://github.com/azdvir
+
+timezone: Asia/Jerusalem
+permalink: pretty
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+
+# "Selected publications": the N newest journal and conference papers, then
+# the M most cited (citations field in papers.bib). Picked on every build.
+selected_pubs:
+  newest: 3
+  most_cited: 2
+
+exclude:
+  - REDESIGN-PLAN.md
+  - README.md
+  - CLAUDE.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle

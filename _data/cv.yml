@@ -1,0 +1,127 @@
+# CV content, from the CV of December 2026. Used by the CV, Teaching and News pages.
+# Only professional details belong here.
+
+contact:
+  email: amitdv@g.ariel.ac.il
+  phone_work: "+972-74-7233019"
+
+education:
+  - { degree: Ph.D., field: Communication Systems Engineering, institution: Ben-Gurion University of the Negev, years: 2004–2010, advisor: Prof. Michael Segal, thesis: Optimizing Traffic Parameters in Wireless Network Communication Backbones }
+  - { degree: M.Sc., field: Electro-Optical Engineering, institution: Ben-Gurion University of the Negev, years: 2002–2004, advisor: Prof. Michael Segal and Dr. Yehuda Ben-Shimol, thesis: "SPLAST: A Novel Approach for Multicasting in Mobile Wireless Ad Hoc Networks" }
+  - { degree: B.Sc., field: Communication Systems Engineering, institution: Ben-Gurion University of the Negev, years: 1998–2002 }
+
+postdoc:
+  - { years: 2010–2012, institution: Budapest University of Technology and Economics, unit: "Department of Telecommunications, CrySyS Lab", host: Dr. Levente Buttyán, funding: EU Marie Skłodowska-Curie fellowship }
+  - { years: "2010", institution: Ariel University, unit: Computer Science, host: Dr. Boaz Ben-Moshe }
+
+positions:
+  - { year: 2023, title: Faculty member, unit: Computer and Software Engineering, institution: Ariel University }
+  - { year: 2022, title: Associate Professor, unit: Computer Science, institution: Ariel University }
+  - { year: 2019, title: Tenure, unit: Computer Science, institution: Ariel University }
+  - { year: 2015, title: Senior Lecturer, unit: Computer Science, institution: Ariel University }
+  - { year: 2012, title: Senior Lecturer, unit: Computer Science, institution: The College of Management Academic Studies }
+
+administration:
+  - { years: 2023–present, role: Head of the Department of Computer and Software Engineering, institution: Ariel University }
+  - { years: 2015–present, role: Head of the Ariel Cyber Innovation Center, institution: Ariel University }
+  - { years: 2015–2023, role: Head of the Cyber track, Computer Science, institution: Ariel University }
+  - { years: 2015–2018, role: Head of Student Projects, Computer Science, institution: Ariel University }
+  - { years: 2013–2014, role: Member of the Faculty Discipline Committee, institution: The College of Management Academic Studies }
+  - { years: 2008–2014, role: Head of Student Projects, Computer Science, institution: The College of Management Academic Studies }
+  - { years: 2008–2014, role: "Chair of the Library Committee, School of Computer Science", institution: The College of Management Academic Studies }
+
+editorial:
+  - { year: 2026, role: Editor, venue: IEEE Networking Letters }
+  - { year: 2026, role: Guest Editor, venue: "IEEE JSTSP, Special Issue on Autonomous and Evolutive Optimization in Networked AI" }
+  - { year: 2022, role: Guest Editor, venue: IET Smart Cities }
+
+organization:
+  - { year: 2027, role: TPC member, venue: "IEEE CCNC, Security, Privacy and Content Protection track" }
+  - { year: 2026, role: Workshop co-chair, venue: "IEEE WoWMoM, 6th International Workshop on Smart Computing for Smart Cities" }
+  - { year: 2024, role: Workshop co-chair, venue: "IEEE WoWMoM, 5th International Workshop on Smart Computing for Smart Cities" }
+  - { year: 2023, role: Workshop co-chair, venue: "IEEE WoWMoM, 4th International Workshop on Smart Computing for Smart Cities" }
+  - { year: 2022, role: Workshop co-chair, venue: "IEEE WoWMoM, 3rd International Workshop on Smart Computing for Smart Cities" }
+  - { year: 2021, role: Workshop co-chair, venue: "IEEE WoWMoM, 2nd International Workshop on Smart Computing for Smart Cities" }
+  - { year: 2020, role: Workshop co-chair, venue: "IEEE WoWMoM, 1st International Workshop on Smart Computing for Smart Cities" }
+  - { year: 2018, role: Workshop co-chair, venue: "IEEE WoWMoM, Workshop on Communication and Networking Techniques for Contemporary Video" }
+  - { year: 2017, role: Workshop co-chair, venue: "IEEE INFOCOM, 3rd Workshop on Communication and Networking Techniques for Contemporary Video" }
+  - { year: 2015, role: Workshop co-chair, venue: "IEEE INFOCOM, 2nd Workshop on Communication and Networking Techniques for Contemporary Video" }
+
+reviewing:
+  journals:
+    - IEEE Transactions on Cognitive Communications and Networking
+    - IEEE Communications Magazine
+    - ACM Computing Surveys
+    - IEEE Transactions on Networking
+    - IEEE Transactions on Dependable and Secure Computing
+    - Computers & Security
+    - Computer Networks
+    - IEEE Transactions on Emerging Topics in Computational Intelligence
+    - IEEE/ACM Transactions on Networking
+    - IEEE Transactions on Intelligent Transportation Systems
+    - IEEE Transactions on Information Forensics and Security
+    - Wireless Networks
+    - Telecommunication Systems
+  conferences:
+    - IEEE International Conference on Communications (ICC)
+    - IEEE Consumer Communications & Networking Conference (CCNC)
+
+memberships:
+  - { years: 2009–present, society: IEEE }
+  - { years: 2009–2015, society: ACM }
+
+courses:
+  - { title: Introduction to Communication Networks, level: Undergraduate, unit: Computer and Software Engineering, institution: Ariel University, years: 2025–present, description: "The fundamental principles of computer networking: the OSI and TCP/IP models, Ethernet, IP, TCP, UDP, DNS and HTTP, routing and switching, congestion control, and wireless and mobile networks, with hands-on work in packet analysis." }
+  - { title: Introduction to Network Security, level: Undergraduate, unit: Electrical and Electronics Engineering, institution: Ariel University, years: 2025–present, description: "Security of modern networks: firewalls, intrusion detection and prevention, VPNs, TLS, denial-of-service attacks and defences, wireless security, and emerging threats in 5G and IoT, with hands-on lab assignments." }
+  - { title: Seminar in Advanced Topics in Cyber Security, level: Undergraduate, institution: Ariel University, years: 2017–present, description: "Students read, present and discuss recent research papers in cyber security and machine learning for security." }
+  - { title: Introduction to Communication Networks, level: Undergraduate, unit: Computer Science, institution: Ariel University, years: 2015–present }
+  - { title: Introduction to Cyber Security, level: Undergraduate, institution: Ariel University, years: 2015–2019, description: "A broad introduction to cyber security: threat landscapes, attack taxonomies, cryptographic foundations, authentication, network security basics and defensive strategies, with real-world case studies." }
+  - { title: Advanced Communication Networks, level: Undergraduate, institution: The College of Management Academic Studies, years: 2013–2015 }
+  - { title: Wireless Communication Networks, level: Undergraduate, institution: The College of Management Academic Studies, years: 2013–2015 }
+
+awards:
+  - { year: 2015, title: Research Encouragement Award, institution: The College of Management Academic Studies }
+  - { year: 2014, title: Best Faculty Member Award, institution: The College of Management Academic Studies }
+  - { year: 2014, title: Research Encouragement Award, institution: The College of Management Academic Studies }
+  - { year: 2013, title: Research Encouragement Award, institution: The College of Management Academic Studies }
+  - { year: 2013, title: Best Faculty Member Award, institution: The College of Management Academic Studies }
+  - { year: 2013, title: Best Lecturer Award, institution: Ruppin Academic Center }
+  - { year: 2012, title: Research Encouragement Award, institution: The College of Management Academic Studies }
+  - { year: 2010, title: Best Lecturer Award, institution: The College of Management Academic Studies }
+  - { year: 2010, title: Marie Skłodowska-Curie Fellowship, institution: European Union }
+  - { year: 2003, title: Excellence Award for Higher Academic Degree Studies, institution: Intel }
+  - { year: 2002, title: Excellence Award, institution: Teva }
+
+grants:
+  competitive:
+    - { years: 2024–present, funder: "Ministry of Innovation, Science and Technology", title: Post-quantum cryptography traffic classification, team: Amit Dvir and Chen Hajaj }
+    - { years: 2023–2024, funder: Ministry of Regional Cooperation, team: Amit Dvir and Chen Hajaj }
+  industry:
+    - { years: 2026–present, funder: MAFAT, title: API security, team: Amit Dvir and Ran Dubin }
+    - { years: 2025–2026, funder: MAFAT, title: Identifying network devices, team: Amit Dvir and Ran Dubin }
+    - { years: 2024–2025, funder: Israel Innovation Authority, title: Optimizing network classification, team: Amit Dvir and Ran Dubin }
+    - { years: 2021–2024, funder: "Israel Innovation Authority, Magnet", title: "ENTM consortium (SDN-WCP)", team: Amit Dvir }
+    - { years: 2021–2023, funder: "Israel Innovation Authority, Magnet", title: "Encrypted network traffic (SDN-WCP)", team: Amit Dvir }
+    - { years: 2019–2021, funder: "Israel Innovation Authority, Magneton", partner: Flash Networks, team: Amit Dvir and Chen Hajaj }
+    - { years: 2019–2021, funder: "Israel Innovation Authority, Magneton", partner: Yifat, team: "Amit Dvir, Chen Hajaj and Uzi Ben-Shalom" }
+    - { years: 2016–2018, funder: "Israel Innovation Authority, Magnet", partner: Nepton, title: SDN-WCP, team: Amit Dvir }
+    - { years: 2015–2018, funder: "Israel Innovation Authority, Magnet", partner: InfoMedia, title: Classification and enrichment of encrypted traffic, team: Amit Dvir }
+    - { years: 2009–2014, funder: "Israel Innovation Authority, Magnet", partner: NETHD, title: Algorithms for cooperative multicast between ISPs, team: Boaz Ben-Moshe and Amit Dvir }
+    - { years: 2011–2012, funder: France Telecom, title: Improved optical network placement, team: Michael Segal and Amit Dvir }
+
+cves:
+  ids:
+    - CVE-2026-30968
+    - CVE-2026-30969
+    - CVE-2026-30970
+  note: Our research group identified and responsibly disclosed three vulnerabilities in the Coral Protocol server as part of our research on agentic AI security.
+
+talks:
+  - { year: 2025, venue: Brno University of Technology }
+  - { year: 2025, venue: "KIOS Research and Innovation Center of Excellence, Cyprus" }
+  - { year: 2020, venue: "Georgi Rakovski Military Academy, Bulgaria" }
+  - { year: 2019, venue: "CrySyS Lab, Budapest University of Technology and Economics" }
+  - { year: 2012, venue: "Electrical and Electronics Engineering, Ariel University" }
+  - { year: 2012, venue: "Software Engineering, Jerusalem College of Engineering" }
+  - { year: 2012, venue: "Computer Science, Interdisciplinary Center Herzliya" }
+  - { year: 2009, venue: "CrySyS Lab, Budapest University of Technology and Economics" }

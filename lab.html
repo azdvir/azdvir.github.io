@@ -1,0 +1,84 @@
+---
+title: Lab
+permalink: /lab/
+layout: default
+description: "Ph.D. and M.Sc. students, alumni and open research topics in Amit Dvir's lab at Ariel University."
+---
+{%- assign s = site.data.students -%}
+{%- assign lab = site.data.lab -%}
+{%- assign cur = s.current.phd.size | plus: s.current.msc.size -%}
+{%- assign grad = s.alumni.phd.size | plus: s.alumni.msc.size | plus: s.alumni.postdoc.size -%}
+<article class="page container">
+  <header class="page-header">
+    <h1>The lab</h1>
+    <p class="lead">{{ lab.intro }}</p>
+  </header>
+
+  <dl class="line-stats">
+    <div><dt>Ph.D. students</dt><dd>{{ s.current.phd.size }}</dd></div>
+    <div><dt>M.Sc. students</dt><dd>{{ s.current.msc.size }}</dd></div>
+    <div><dt>Ph.D. graduates</dt><dd>{{ s.alumni.phd.size }}</dd></div>
+    <div><dt>M.Sc. graduates</dt><dd>{{ s.alumni.msc.size }}</dd></div>
+    <div><dt>Postdocs</dt><dd>{{ s.alumni.postdoc.size }}</dd></div>
+  </dl>
+
+  <section class="pub-section">
+    <h2>Current students</h2>
+    {%- for grp in (1..2) %}
+      {%- if grp == 1 %}{% assign list = s.current.phd %}{% assign label = "Ph.D." %}{% else %}{% assign list = s.current.msc %}{% assign label = "M.Sc." %}{% endif %}
+      <h3 class="group-heading">{{ label }} students <span class="chip-count">{{ list.size }}</span></h3>
+      <div class="person-grid">
+        {%- for st in list %}
+        <div class="person">
+          <span class="avatar" aria-hidden="true">{{ st.name | split: " " | first | slice: 0 }}{{ st.name | split: " " | last | slice: 0 }}</span>
+          <div>
+            <p class="person-name">{{ st.name }}</p>
+            <p class="person-topic">{{ st.topic }}</p>
+            <p class="person-meta">{{ label }}{% if st.note %} ({{ st.note }}){% endif %} since {{ st.since }}{% if st.co_supervisor %} · with {{ st.co_supervisor }}{% endif %}</p>
+          </div>
+        </div>
+        {%- endfor %}
+      </div>
+    {%- endfor %}
+  </section>
+
+  <section class="pub-section join" id="join">
+    <h2>Join the lab</h2>
+    <p class="section-intro">{{ lab.join_intro }}</p>
+    <div class="line-cards">
+      {%- for t in lab.topics %}
+      {%- assign line = site.data.research_lines | where: "id", t.line | first -%}
+      <div class="line-card" style="--line-color: {{ line.color | default: '#0f766e' }}">
+        <span class="line-card-bar" aria-hidden="true"></span>
+        <h3>{{ t.title }}</h3>
+        <p>{{ t.text }}</p>
+        <p class="line-card-meta"><a href="mailto:{{ site.data.profile.email }}?subject={{ 'Prospective student: ' | append: t.title | uri_escape }}">Email about this topic →</a></p>
+      </div>
+      {%- endfor %}
+    </div>
+    <p class="join-note">{{ lab.join_note }}</p>
+  </section>
+
+  <section class="pub-section">
+    <h2>Alumni</h2>
+    <div class="alumni-grid">
+      <div>
+        <h3 class="group-heading">Ph.D. <span class="chip-count">{{ s.alumni.phd.size }}</span></h3>
+        <ul class="alumni">{% for a in s.alumni.phd %}<li><strong>{{ a.name }}</strong> <span>{{ a.year }}, {{ a.institution }}</span></li>{% endfor %}</ul>
+        <h3 class="group-heading">Postdoc <span class="chip-count">{{ s.alumni.postdoc.size }}</span></h3>
+        <ul class="alumni">{% for a in s.alumni.postdoc %}<li><strong>{{ a.name }}</strong> <span>{{ a.year }}, {{ a.institution }}</span></li>{% endfor %}</ul>
+      </div>
+      <div>
+        <h3 class="group-heading">M.Sc. <span class="chip-count">{{ s.alumni.msc.size }}</span></h3>
+        <ul class="alumni">{% for a in s.alumni.msc %}<li><strong>{{ a.name }}</strong> <span>{{ a.year }}, {{ a.institution }}</span></li>{% endfor %}</ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="pub-section">
+    <h2>Collaborators</h2>
+    <ul class="venue-list">
+      {%- for c in lab.collaborators %}<li>{% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}, {{ c.affiliation }}</li>{% endfor %}
+    </ul>
+  </section>
+</article>

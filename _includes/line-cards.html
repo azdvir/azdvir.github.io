@@ -1,0 +1,11 @@
+{%- comment -%} Cards for all research lines, used on the home and research pages. {%- endcomment -%}
+<div class="line-cards">
+  {%- for l in site.data.pub_stats.lines %}
+  <a class="line-card" href="{{ '/research/' | append: l.id | append: '/' | relative_url }}" style="--line-color: {{ l.color }}">
+    <span class="line-card-bar" aria-hidden="true"></span>
+    <h3>{{ l.name }}</h3>
+    <p>{{ l.summary }}</p>
+    <p class="line-card-meta">{{ l.count }} papers{% if l.first_year %}, {{ l.first_year }} to {{ l.last_year }}{% endif %}</p>
+  </a>
+  {%- endfor %}
+</div>

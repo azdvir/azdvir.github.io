@@ -1,0 +1,165 @@
+---
+layout: default
+title: Home
+permalink: /
+---
+{%- assign p = site.data.profile -%}
+<section class="hero">
+  <div class="container hero-grid">
+    <img class="hero-photo" src="{{ p.photo | relative_url }}?v={{ site.time | date: '%s' }}" alt="Portrait of {{ p.name }}" width="180" height="210">
+    <div>
+      <h1>{{ p.name }}</h1>
+      <p class="hero-tagline">{{ p.tagline }}</p>
+      <ul class="hero-roles">
+        <li><strong>{{ p.title }}</strong>, <a href="{{ p.affiliation_url }}">{{ p.affiliation }}</a></li>
+        {%- for r in p.roles %}
+        <li>{{ r | org_links }}</li>
+        {%- endfor %}
+      </ul>
+      <ul class="social-links" aria-label="Profiles">
+        {%- for l in p.links %}
+        <li><a href="{{ l.url | relative_url }}" aria-label="{{ l.name }}" title="{{ l.name }}">{% include icon.html name=l.icon %}</a></li>
+        {%- endfor %}
+      </ul>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{{ '/research/' | relative_url }}">Explore the research</a>
+        <a class="btn btn-ghost" href="{{ '/lab/' | relative_url }}#join">Join the lab</a>
+      </div>
+    </div>
+  </div>
+  {%- assign st = site.data.pub_stats -%}
+  {%- assign m = site.data.metrics -%}
+  <div class="container">
+    <dl class="stats" aria-label="Research in numbers">
+      {%- if m.citations %}
+      {%- assign c = m.citations | plus: 0 -%}
+      {%- if c >= 1000 -%}
+        {%- assign c_th = c | divided_by: 1000 -%}
+        {%- assign c_rest = c | modulo: 1000 | prepend: '00' | slice: -3, 3 -%}
+        {%- capture c_text %}{{ c_th }},{{ c_rest }}{% endcapture -%}
+      {%- else -%}
+        {%- assign c_text = c -%}
+      {%- endif %}
+      <div class="stat"><dt>Citations</dt><dd>{{ c_text }}</dd></div>
+      {%- endif %}
+      {%- if m.h_index %}
+      <div class="stat"><dt>h-index</dt><dd>{{ m.h_index }}</dd></div>
+      {%- endif %}
+      {%- if m.i10_index %}
+      <div class="stat"><dt>i10-index</dt><dd>{{ m.i10_index }}</dd></div>
+      {%- endif %}
+      <div class="stat"><dt>Peer-reviewed papers</dt><dd>{{ st.peer_reviewed }}</dd></div>
+      <div class="stat"><dt>Journal articles</dt><dd>{{ st.journal }}</dd></div>
+      <div class="stat"><dt>Conference papers</dt><dd>{{ st.conference }}</dd></div>
+      <div class="stat"><dt>Co-authors</dt><dd>{{ st.coauthors }}</dd></div>
+      {%- assign sd = site.data.students -%}
+      <div class="stat"><dt>Students in the lab</dt><dd>{{ sd.current.phd.size | plus: sd.current.msc.size }}</dd></div>
+    </dl>
+    {%- if m.updated %}<p class="stats-note">Citation figures from Google Scholar, {{ m.updated }}.</p>{% endif %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>Leadership and service</h2></div>
+    <div class="card-grid">
+      {%- for l in site.data.profile.leadership %}
+      <div class="card">
+        <span class="tag">{{ l.role }}</span>
+        <h3 class="card-title-gap">{{ l.org | org_links }}</h3>
+        <p>{{ l.text | org_links }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Funding</h2>
+      <a href="{{ '/cv/' | relative_url }}#grants">All grants →</a>
+    </div>
+    <p class="section-intro">Active competitive and industry grants. Past funders include the Israel Innovation Authority, the Ministry of Innovation, Science and Technology, MAFAT, France Telecom and the EU Marie Skłodowska-Curie programme.</p>
+    {% include grants.html active_only=true %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>{{ st.peer_reviewed }} peer-reviewed papers since {{ st.first_year }}</h2>
+      <a href="{{ '/publications/' | relative_url }}">All publications →</a>
+    </div>
+    <p class="section-intro">
+      {{ st.journal }} journal articles and {{ st.conference }} conference papers, one pill each, coloured by research line.
+      Hover or tap a pill to see the paper.
+    </p>
+    {% include pub-chart.html %}
+
+    <h3 class="venues-heading">Published in</h3>
+    <ul class="venue-list">
+      {%- for v in st.top_venues %}
+      <li>{{ v.name }}</li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Research</h2>
+      <a href="{{ '/research/' | relative_url }}">All research lines →</a>
+    </div>
+    <p class="section-intro">
+      My group works where machine learning meets networking: understanding traffic without breaking
+      encryption, keeping networks and AI systems secure, and predicting the experience users actually get.
+    </p>
+    {% include line-cards.html %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>News</h2>
+      <a href="{{ '/news/' | relative_url }}">All news →</a>
+    </div>
+    <div class="news-grid">
+      {% include linkedin-latest.html %}
+      {%- for n in site.data.news limit: 3 %}
+      <div class="news-card">
+        <p class="news-meta"><span class="badge">{{ n.type | capitalize }}</span> {{ n.year }}</p>
+        <p class="news-text">{{ n.text | org_links }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>About</h2></div>
+    <div class="prose">
+      <p>
+        I am an Associate Professor and Head of the <a href="{{ p.department_url }}">Department of Computer and Software Engineering</a> at
+        <a href="{{ p.affiliation_url }}">Ariel University</a>, Israel, and Head of the <a href="{{ p.acic_url }}">Ariel Cyber Innovation Center (ACIC)</a>.
+      </p>
+      <p>
+        I studied at Ben-Gurion University of the Negev: a B.Sc. in Communication Systems Engineering,
+        an M.Sc. in Electro-Optical Engineering and a Ph.D. in Communication Systems Engineering.
+        From 2010 to 2012 I was a Marie Skłodowska-Curie postdoctoral fellow at the
+        <a href="https://www.crysys.hu/">Laboratory of Cryptography and System Security (CrySyS Lab)</a>,
+        Budapest University of Technology and Economics.
+      </p>
+      <p>
+        I lead a research group of PhD and M.Sc. students and work closely with industry and national research programmes.
+        My research lies at the intersection of systems and theory: I look for real network problems through
+        discussions with industry, develop principled solutions using mathematics, machine learning and networking,
+        and transfer them back into working systems.
+      </p>
+    </div>
+  </div>
+</section>
+<script src="{{ '/assets/js/linkedin.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

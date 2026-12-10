@@ -1,0 +1,50 @@
+# Short venue names. The first pattern (a case-insensitive regular expression)
+# that matches the venue from papers.bib wins.
+- { match: "consumer communications", short: "IEEE CCNC" }
+- { match: "^CCNC$", short: "IEEE CCNC" }
+- { match: "international conference on communications|\\(ICC\\)", short: "IEEE ICC" }
+- { match: "INFOCOM", short: "IEEE INFOCOM" }
+- { match: "wireless communications and networking conference", short: "IEEE WCNC" }
+- { match: "world of wireless, mobile and multimedia|WoWMoM", short: "IEEE WoWMoM" }
+- { match: "computing, networking and communications", short: "IEEE ICNC" }
+- { match: "personal, indoor and mobile radio", short: "IEEE PIMRC" }
+- { match: "mobile ad-hoc and sensor systems", short: "IEEE MASS" }
+- { match: "SIGCOMM", short: "ACM SIGCOMM" }
+- { match: "MSWiM", short: "ACM MSWiM" }
+- { match: "CAMAD", short: "IEEE CAMAD" }
+- { match: "IFIP Networking", short: "IFIP Networking" }
+- { match: "TAMC", short: "TAMC" }
+- { match: "ICCSAMA", short: "ICCSAMA" }
+- { match: "IPIN", short: "IPIN" }
+- { match: "WPNC", short: "WPNC" }
+- { match: "DMIAF", short: "IEEE DMIAF" }
+- { match: "ICDCS", short: "IEEE ICDCS Workshops" }
+- { match: "IEEE CIT", short: "IEEE CIT Workshops" }
+- { match: "Software Engineering and Methodology", short: "ACM TOSEM" }
+- { match: "KSII", short: "KSII TIIS" }
+- { match: "International Journal of Information Security", short: "IJIS" }
+- { match: "Distributed Sensor Networks", short: "IJDSN" }
+- { match: "Communication Systems$", short: "IJCS" }
+- { match: "Wireless Communications and Mobile Computing", short: "WCMC" }
+- { match: "Graph Algorithms", short: "JGAA" }
+- { match: "Journal of Heuristics", short: "Journal of Heuristics" }
+- { match: "interspeech", short: "Interspeech" }
+- { match: "cyber security cryptograph|cyber security cryptology", short: "CSCML" }
+- { match: "FedCSIS", short: "FedCSIS" }
+- { match: "transactions on information forensics", short: "IEEE TIFS" }
+- { match: "transactions on mobile computing", short: "IEEE TMC" }
+- { match: "transactions on network and service management", short: "IEEE TNSM" }
+- { match: "transactions on intelligent transportation", short: "IEEE T-ITS" }
+- { match: "transactions on audio, speech", short: "IEEE/ACM TASLP" }
+- { match: "ACM Computing Surveys", short: "ACM Computing Surveys" }
+- { match: "ACM Transactions on AI Security", short: "ACM TAISAP" }
+- { match: "^IEEE Access$", short: "IEEE Access" }
+- { match: "^Computers & Security$", short: "Computers & Security" }
+- { match: "^Computer Networks$", short: "Computer Networks" }
+- { match: "^Computer Communications$", short: "Computer Communications" }
+- { match: "Expert Systems with Applications", short: "Expert Systems with Applications" }
+- { match: "^Ad Hoc Networks$", short: "Ad Hoc Networks" }
+- { match: "Multimedia Tools and Applications", short: "Multimedia Tools and Applications" }
+- { match: "^Vehicular Communications$", short: "Vehicular Communications" }
+- { match: "^Wireless Networks$", short: "Wireless Networks" }
+- { match: "^Sensors$", short: "Sensors" }

@@ -1,0 +1,25 @@
+# Per-paper corrections, keyed by the BibTeX key in papers.bib.
+# Possible fields:
+#   line: qoe | encrypted | security | wireless | interdisciplinary
+#   kind: journal | conference | chapter | preprint | talk | patent | thesis | other
+#   venue_short: short venue name for the chart and the list
+# "Selected publications" are picked automatically (newest + most cited); see selected_pubs in _config.yml.
+
+# Social-science papers that mention "attacks"
+benshalom2023female: { line: interdisciplinary }
+benshalom2020micro: { line: interdisciplinary }
+benshalom2021microhe: { line: interdisciplinary }
+
+# API security, not traffic classification
+aharon2025classification: { line: security }
+aharon2026small: { line: security }
+
+# Fault and anomaly detection in cloud microservices
+aharon2026uncovering: { line: security }
+
+# Classifying encrypted video traffic belongs with encrypted traffic
+dvir2020encrypted: { line: encrypted }
+dubin2017know: { line: encrypted }
+dubin2018video: { line: encrypted }
+dubin2016safari: { line: encrypted }
+dubin2016blackhat: { line: encrypted }

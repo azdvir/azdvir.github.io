@@ -1,0 +1,20 @@
+{%- comment -%}
+  Research grants from _data/cv.yml.
+  include.active_only=true shows only grants that end this year or later, or "present".
+{%- endcomment -%}
+{%- assign g = site.data.cv.grants -%}
+{%- assign this_year = site.time | date: "%Y" | plus: 0 -%}
+{%- assign all = g.competitive | concat: g.industry -%}
+<ul class="grant-list">
+  {%- for x in all %}
+    {%- assign end_text = x.years | split: "–" | last | strip -%}
+    {%- assign end = end_text | plus: 0 -%}
+    {%- assign active = false -%}{%- if end_text == "present" or end >= this_year %}{% assign active = true %}{% endif -%}
+    {%- if include.active_only and active == false %}{% continue %}{% endif %}
+  <li class="grant{% if active %} grant-active{% endif %}">
+    <p class="grant-title">{{ x.title | default: x.partner | default: "Research grant" }}</p>
+    <p class="grant-meta">{{ x.years }} · {{ x.funder }}{% if x.partner and x.title %} · with {{ x.partner }}{% endif %} · {{ x.team }}
+      {%- if active %} <span class="badge badge-rank">Active</span>{% endif %}</p>
+  </li>
+  {%- endfor %}
+</ul>

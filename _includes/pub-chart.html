@@ -1,0 +1,36 @@
+{%- comment -%}
+  Publications per year: one pill per paper, coloured by research line.
+  Hollow pills are entries that are not counted: not peer-reviewed (preprints, talks, patents, theses, editorials) or not yet published.
+{%- endcomment -%}
+{%- assign st = site.data.pub_stats -%}
+{%- assign first = st.first_year -%}
+{%- assign last = st.last_year -%}
+<figure class="pub-chart" aria-labelledby="pub-chart-caption">
+  <div class="pub-chart-cols" role="list">
+    {%- for y in (first..last) %}
+      {%- assign group = site.data.pub_years | where: "year", y | first -%}
+      <div class="pub-col" role="listitem" aria-label="{{ y }}: {{ group.pubs.size | default: 0 }} publications">
+        <div class="pub-col-stack">
+          {%- if group %}
+          {%- assign ordered = group.pubs | reverse -%}
+          {%- for p in ordered %}
+            {%- assign line = site.data.research_lines | where: "id", p.line | first -%}
+            <a class="pill{% unless p.counted %} pill-hollow{% endunless %}" href="{{ '/publications/' | relative_url }}#{{ p.key }}"
+               style="--line-color: {{ line.color }}" title="{{ p.title | escape }} ({{ p.venue_short | escape }}, {{ p.year }})"
+               aria-label="{{ p.title | escape }}"></a>
+          {%- endfor %}
+          {%- endif %}
+        </div>
+        <span class="pub-col-year{% assign m = y | modulo: 2 %}{% if m == 1 %} pub-col-year-odd{% endif %}">{{ y | append: "" | slice: 2, 2 | prepend: "'" }}</span>
+      </div>
+    {%- endfor %}
+  </div>
+  <figcaption id="pub-chart-caption">
+    <ul class="pub-legend">
+      {%- for l in st.lines %}
+      <li style="--line-color: {{ l.color }}"><a href="{{ '/publications/' | relative_url }}?line={{ l.id }}"><span class="dot" aria-hidden="true"></span>{{ l.short }} <strong>{{ l.count }}</strong></a></li>
+      {%- endfor %}
+      <li class="pub-legend-hollow"><span class="dot dot-hollow" aria-hidden="true"></span>Preprints, patents and other</li>
+    </ul>
+  </figcaption>
+</figure>

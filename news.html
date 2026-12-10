@@ -1,0 +1,36 @@
+---
+title: News
+permalink: /news/
+layout: default
+description: "News from Amit Dvir: papers, grants, service and posts."
+---
+{%- assign recent = site.data.pubs | where_exp: "p", "p.year >= 2025" | where_exp: "p", "p.counted" -%}
+<article class="page container">
+  <header class="page-header">
+    <h1>News</h1>
+    <p class="lead">Latest posts, papers, grants and service.</p>
+  </header>
+
+  <div class="news-grid">
+    {% include linkedin-latest.html %}
+  </div>
+
+  <section class="pub-section">
+    <h2>Recent papers</h2>
+    <ol class="pub-list">
+      {%- for p in recent %}{% include pub-item.html p=p prefix="news-" %}{% endfor %}
+    </ol>
+  </section>
+
+  <section class="pub-section">
+    <h2>Other news</h2>
+    {%- assign groups = site.data.news | group_by: "year" -%}
+    {%- for g in groups %}
+    <h3 class="pub-year-heading">{{ g.name }}</h3>
+    <ul class="news-list">
+      {%- for n in g.items %}<li><span class="badge">{{ n.type | capitalize }}</span> {{ n.text | org_links }}</li>{% endfor %}
+    </ul>
+    {%- endfor %}
+  </section>
+</article>
+<script src="{{ '/assets/js/linkedin.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

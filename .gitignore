@@ -1,0 +1,20 @@
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+.bundle/
+vendor/
+.DS_Store
+.idea/
+.vscode/
+.claude/
+
+# Private source material is kept outside the repository. Never commit any of it.
+_inbox/
+REDESIGN-PLAN.md
+*.doc
+*.docx
+
+# Claude Code working files: kept locally, never committed
+CLAUDE.md
+.claude.zip

@@ -1,0 +1,18 @@
+{%- assign p = site.data.profile -%}
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>{{ p.name }}</strong><br>
+      {{ p.title }}, <a href="{{ p.affiliation_url }}">{{ p.affiliation }}</a><br>
+      <a href="mailto:{{ p.email }}">{{ p.email }}</a>
+    </div>
+    <ul class="social-links" aria-label="Profiles">
+      {%- for l in p.links %}
+      <li><a href="{{ l.url | relative_url }}" aria-label="{{ l.name }}" title="{{ l.name }}">{% include icon.html name=l.icon %}</a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+  <div class="container footer-meta">
+    © {{ 'now' | date: '%Y' }} {{ p.name }} · <a href="{{ '/feed.xml' | relative_url }}">Feed</a>
+  </div>
+</footer>

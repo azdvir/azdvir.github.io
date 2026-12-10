@@ -1,0 +1,44 @@
+# Research lines. Each paper is assigned to the FIRST line whose keywords
+# appear in its title (case-insensitive). Order matters.
+# To move a single paper, use _data/pub_overrides.yml instead of editing keywords.
+# "order" sets the display order on the site; the file order sets classification priority.
+- id: qoe
+  order: 3
+  name: QoE and video streaming
+  short: QoE and video
+  color: "#f59e0b"
+  summary: Modelling and predicting what users actually experience, from adaptive video streaming to online gaming and video calls.
+  keywords: [video, streaming, dash, qoe, quality of experience, gaming, mpeg, ad insertion, adaptation logic]
+
+- id: encrypted
+  order: 1
+  name: Encrypted traffic classification
+  short: Encrypted traffic
+  color: "#14b8a6"
+  summary: Machine learning that identifies applications, services and threats in encrypted network traffic, without decrypting it.
+  keywords: [encrypted, traffic classification, https, classification-by-retrieval, classification by retrieval, post-quantum, pqclass, file type, youtube, out-of-distribution, time-bending, eimtc]
+
+- id: security
+  order: 2
+  name: Network and AI security
+  short: Security
+  color: "#f43f5e"
+  summary: Detecting and defending against attacks on networks, mobile devices, APIs and AI agents.
+  keywords: [malware, android, mamadroid, malicious, attack, evasion, security, secure, securing, intrusion, anomal, spam, wormhole, fictitious, poisoning, dns, api, crystal ball, rpl, sprinkler, vera, disarm, a2a, agentic, jamming, sdtp, stwsn, uav, verification, cybersecurity]
+
+- id: wireless
+  order: 4
+  name: Wireless and ad hoc networks
+  short: Wireless networks
+  color: "#3b82f6"
+  summary: Routing, placement and monitoring in wireless, ad hoc, sensor and software-defined networks.
+  keywords: [wireless, ad hoc, manet, sensor, routing, multicast, splast, sdn, controller placement, antenna, gnss, positioning, lane, disaster, dtn, delay tolerant, backpressure, centdian, coredian, core node, handoff, wi-fi, wlan, v2i, cache, backbone, qos, geographic, content simultaneously]
+
+- id: interdisciplinary
+  order: 5
+  name: Interdisciplinary AI
+  short: Interdisciplinary
+  color: "#8b5cf6"
+  summary: Machine learning and data analysis with colleagues in speech, health and the social sciences.
+  keywords: []
+  fallback: true
