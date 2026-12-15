@@ -1,4 +1,5 @@
 # Texts for the Lab page. Students themselves are in _data/students.yml.
+name: Ariel Cyber Innovation Center
 intro: >-
   Ph.D. and M.Sc. students working on encrypted traffic, network and AI security, and quality of experience,
   most of them co-supervised with colleagues at Ariel University and partner institutions.
@@ -30,7 +31,7 @@ collaborators:
   - { name: Ariel Stulman, affiliation: Jerusalem College of Technology, url: "https://www.jct.ac.il/facultyresearch/2017-2021/91/" }
   - { name: Ofer Hadar, affiliation: Ben-Gurion University of the Negev, url: "https://www.bgu.ac.il/en/researcher/ofer-hadar/" }
   - { name: Boaz Ben-Moshe, affiliation: Ariel University, url: "https://cris.iucc.ac.il/en/persons/boaz-ben-moshe/" }
-  - { name: Revital Marbel, affiliation: Ariel University }
+  - { name: Revital Marbel, affiliation: Holon Institute of Technology (HIT), url: "https://www.hit.ac.il/staff/96903-revital-marbel/" }
   - { name: Angelos Marnerides, affiliation: University of Cyprus, url: "https://www.dcs.gla.ac.uk/~akm/index.html" }
   - { name: Yoram Haddad, affiliation: Jerusalem College of Technology, url: "https://netlab.jct.ac.il/" }
   - { name: Levente Buttyán, affiliation: Budapest University of Technology and Economics, url: "https://www.hit.bme.hu/~buttyan/" }

@@ -21,7 +21,7 @@ description: "How to contact Amit Dvir at Ariel University."
     </div>
     <div class="line-card">
       <h3>Address</h3>
-      <p><a href="{{ p.department_url }}">Department of Computer and Software Engineering</a><br>Ariel University, Ariel, Israel</p>
+      <p><a href="{{ p.department_url }}">Department of Computer and Software Engineering</a><br>{{ p.office }}<br>Ariel University, {{ p.location }}</p>
     </div>
   </div>
 
@@ -29,6 +29,7 @@ description: "How to contact Amit Dvir at Ariel University."
     <h2>Profiles</h2>
     <ul class="venue-list">
       {%- for l in p.links %}{% unless l.icon == "email" %}<li><a href="{{ l.url | relative_url }}">{{ l.name }}</a></li>{% endunless %}{% endfor %}
+      {%- for l in p.more_links %}<li><a href="{{ l.url }}">{{ l.name }}</a></li>{% endfor %}
     </ul>
   </section>
 

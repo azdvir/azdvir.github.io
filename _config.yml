@@ -20,6 +20,10 @@ social:
     - https://orcid.org/0000-0002-3670-0784
     - https://www.linkedin.com/in/amit-dvir-b3111b7/
     - https://github.com/azdvir
+    - https://dblp.org/pid/79/4531.html
+    - https://www.semanticscholar.org/author/2439506
+    - https://www.scopus.com/authid/detail.uri?authorId=6701394202
+    - https://www.researchgate.net/profile/Amit-Dvir
 
 timezone: Asia/Jerusalem
 permalink: pretty
@@ -50,7 +54,6 @@ exclude:
   - REDESIGN-PLAN.md
   - README.md
   - CLAUDE.md
-  - LICENSE
   - Gemfile
   - Gemfile.lock
   - vendor

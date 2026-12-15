@@ -21,6 +21,7 @@ orgs:
   - url: https://www.comsoc.org/publications/journals/ieee-lnet
     names: [IEEE Networking Letters]
 location: Ariel, Israel
+office: "Building 58, floor 3, room 58.3.39A"
 email: amitdv@g.ariel.ac.il
 photo: /assets/img/prof_pic.jpg
 cv_pdf: /assets/pdf/cv.pdf
@@ -60,8 +61,13 @@ links:
     icon: cv
     url: /assets/pdf/cv.pdf
 
-# Latest LinkedIn post: an RSS feed of the profile (rss.app), read in the browser
-# through rss2json. Same feed as the old site.
-linkedin:
-  profile: https://www.linkedin.com/in/amit-dvir-b3111b7/
-  rss: https://rss.app/feeds/MyCmjZ0TVFeGLzgA.xml
+# More profiles, listed on the Contact page only
+more_links:
+  - name: DBLP
+    url: https://dblp.org/pid/79/4531.html
+  - name: Semantic Scholar
+    url: https://www.semanticscholar.org/author/2439506
+  - name: Scopus
+    url: https://www.scopus.com/authid/detail.uri?authorId=6701394202
+  - name: ResearchGate
+    url: https://www.researchgate.net/profile/Amit-Dvir
