@@ -12,15 +12,15 @@ description: "How to contact Amit Dvir at Ariel University."
   </header>
   <div class="line-cards">
     <div class="line-card">
-      <h3>Email</h3>
+      <h2>Email</h2>
       <p><a href="mailto:{{ p.email }}">{{ p.email }}</a></p>
     </div>
     <div class="line-card">
-      <h3>Phone</h3>
+      <h2>Phone</h2>
       <p><a href="tel:{{ site.data.cv.contact.phone_work | remove: '-' }}">{{ site.data.cv.contact.phone_work }}</a></p>
     </div>
     <div class="line-card">
-      <h3>Address</h3>
+      <h2>Address</h2>
       <p><a href="{{ p.department_url }}">Department of Computer and Software Engineering</a><br>{{ p.office }}<br>Ariel University, {{ p.location }}</p>
     </div>
   </div>

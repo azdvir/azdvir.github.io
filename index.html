@@ -30,7 +30,7 @@ permalink: /
   {%- assign st = site.data.pub_stats -%}
   {%- assign m = site.data.metrics -%}
   <div class="container">
-    <dl class="stats" aria-label="Research in numbers">
+    <dl class="stats">
       {%- if m.citations %}
       {%- assign c = m.citations | plus: 0 -%}
       {%- if c >= 1000 -%}
@@ -93,7 +93,7 @@ permalink: /
     </div>
     <p class="section-intro">
       {{ st.journal }} journal articles and {{ st.conference }} conference papers, one pill each, coloured by research line.
-      Hover or tap a pill to see the paper.
+      Hover over a pill to see the paper, or browse the full list.
     </p>
     {% include pub-chart.html %}
 

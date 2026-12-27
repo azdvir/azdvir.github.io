@@ -1,0 +1,11 @@
+# Opens a pull request when a gem or a GitHub Action has an update.
+version: 2
+updates:
+  - package-ecosystem: bundler
+    directory: /
+    schedule:
+      interval: monthly
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

@@ -1,0 +1,43 @@
+---
+title: Accessibility
+permalink: /accessibility/
+layout: default
+description: "Accessibility statement for Amit Dvir's website: what was done, known limitations and how to report a problem."
+---
+{%- assign p = site.data.profile -%}
+<article class="page container">
+  <header class="page-header">
+    <h1>Accessibility statement</h1>
+    <p class="lead">This site should be usable by everyone, including people who use a keyboard, a screen reader or enlarged text.</p>
+  </header>
+
+  <div class="prose">
+    <h2>Standard</h2>
+    <p>The site aims to meet level AA of the Web Content Accessibility Guidelines (WCAG) 2.2. The Israeli standard, IS 5568, is based on an earlier version of the same guidelines.</p>
+
+    <h2>What was done</h2>
+    <ul>
+      <li>All pages can be used with a keyboard, with a visible focus outline and a link that skips to the main content.</li>
+      <li>Pages use headings, lists and landmarks that screen readers can navigate, and images have text alternatives.</li>
+      <li>Text and controls have sufficient contrast in both the light and the dark theme.</li>
+      <li>Text can be enlarged in the browser, and pages adapt to narrow screens.</li>
+      <li>Animations are turned off for visitors who ask their device to reduce motion.</li>
+      <li>The publications chart has a text version for screen readers, and every paper in it is also in the <a href="{{ '/publications/' | relative_url }}">full list of publications</a>.</li>
+    </ul>
+
+    <h2>Known limitations</h2>
+    <ul>
+      <li>The PDF version of the CV may not be fully accessible. The same information is available on the <a href="{{ '/cv/' | relative_url }}">CV page</a>.</li>
+      <li>Papers and other sites linked from here belong to other organisations, and their accessibility may differ.</li>
+      <li>The site was checked with automated tests and a keyboard. It has not been audited by an accessibility expert.</li>
+    </ul>
+
+    <h2>Report a problem</h2>
+    <p>If something on this site is hard to use, or you need information in another format, please contact {{ p.name }}
+      by email at <a href="mailto:{{ p.email }}?subject=Website%20accessibility">{{ p.email }}</a>
+      or by phone at <a href="tel:{{ site.data.cv.contact.phone_work | remove: '-' }}">{{ site.data.cv.contact.phone_work }}</a>.
+      It helps to mention the page, what you were trying to do, and the browser or assistive technology you use.</p>
+
+    <p><small>Last reviewed: December 2026.</small></p>
+  </div>
+</article>

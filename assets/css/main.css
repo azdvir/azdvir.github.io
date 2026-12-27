@@ -8,13 +8,14 @@
   --text: #13202e;
   --text-muted: #556576;
   --border: #dbe2ea;
+  --control-border: #7b8a9a; /* 3:1 on the background, for inputs and buttons */
   --accent: #0f766e;
   --accent-strong: #0b5c56;
   --accent-soft: #d5f2ee;
   --hero-bg: #0b1f33;
   --hero-bg-2: #12385a;
   --hero-text: #eef5fb;
-  --hero-muted: #a9bdd0;
+  --hero-muted: #bccbda;
   --hero-accent: #2dd4bf;
   --icon-cut: var(--surface);
   --shadow: 0 1px 2px rgb(15 30 50 / 6%), 0 6px 20px rgb(15 30 50 / 6%);
@@ -32,6 +33,7 @@
     --text: #e6eef6;
     --text-muted: #9fb1c3;
     --border: #22384d;
+    --control-border: #5f7a94;
     --accent: #2dd4bf;
     --accent-strong: #5eead4;
     --accent-soft: #123a3a;
@@ -47,6 +49,7 @@
   --text: #e6eef6;
   --text-muted: #9fb1c3;
   --border: #22384d;
+  --control-border: #5f7a94;
   --accent: #2dd4bf;
   --accent-strong: #5eead4;
   --accent-soft: #123a3a;
@@ -59,7 +62,7 @@
    Base
    ========================================================== */
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 76px; }
 body {
   margin: 0;
   background: var(--bg);
@@ -85,7 +88,17 @@ h1 { font-size: clamp(2rem, 4vw, 2.75rem); }
 h2 { font-size: clamp(1.4rem, 2.6vw, 1.85rem); }
 h3 { font-size: 1.2rem; }
 p { margin: 0 0 1em; }
-:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.hero :focus-visible { outline-color: var(--hero-accent); }
+main:focus { outline: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  .line-card:hover { transform: none; }
+}
+/* Windows high contrast: keep the colours that carry meaning */
+@media (forced-colors: active) { .pill, .dot, .line-swatch, .line-card-bar { forced-color-adjust: none; } }
 
 .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 16px; }
 @media (min-width: 700px) { .container { padding: 0 28px; } }
@@ -118,7 +131,7 @@ p { margin: 0 0 1em; }
 
 .icon-btn {
   display: inline-grid; place-items: center; width: 40px; height: 40px;
-  border: 1px solid var(--border); border-radius: 10px;
+  border: 1px solid var(--control-border); border-radius: 10px;
   background: var(--surface); color: var(--text); cursor: pointer;
 }
 .icon-btn svg { width: 20px; height: 20px; }
@@ -148,7 +161,7 @@ p { margin: 0 0 1em; }
    ========================================================== */
 .hero {
   background:
-    radial-gradient(1200px 500px at 85% -10%, rgb(45 212 191 / 18%), transparent 60%),
+    radial-gradient(1200px 500px at 85% -10%, rgb(45 212 191 / 10%), transparent 60%),
     linear-gradient(160deg, var(--hero-bg), var(--hero-bg-2));
   color: var(--hero-text);
   padding: 56px 0 64px;
@@ -287,13 +300,12 @@ p { margin: 0 0 1em; }
 }
 #pub-search {
   width: 100%; padding: 11px 14px; font: inherit; color: var(--text);
-  background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+  background: var(--surface); border: 1px solid var(--control-border); border-radius: 10px;
 }
-#pub-search:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
 .chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .chip {
   display: inline-flex; align-items: center; gap: 4px; padding: 5px 11px; border-radius: 999px;
-  border: 1px solid var(--border); background: var(--surface); color: var(--text-muted);
+  border: 1px solid var(--control-border); background: var(--surface); color: var(--text-muted);
   font: inherit; font-size: .88rem; cursor: pointer;
 }
 .chip:hover { color: var(--text); border-color: var(--accent); }
@@ -341,7 +353,7 @@ p { margin: 0 0 1em; }
 }
 .line-card:hover { border-color: var(--line-color); transform: translateY(-2px); color: var(--text); }
 .line-card-bar { position: absolute; inset: 0 0 auto 0; height: 4px; background: var(--line-color); }
-.line-card h3 { margin-bottom: .4em; }
+.line-card h2, .line-card h3 { font-size: 1.2rem; margin-bottom: .4em; }
 .line-card p { color: var(--text-muted); font-size: .97rem; margin: 0; }
 .line-card .line-card-meta { margin-top: 12px; font-size: .88rem; font-weight: 600; color: var(--text); }
 
