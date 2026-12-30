@@ -21,6 +21,9 @@ alumni:
     - { name: Aviram Zilberman, year: 2022, institution: Ariel University, co_supervisor: Yoram Haddad (JCT) }
     - { name: Or Haim Anidjar, year: 2022, institution: Ariel University, co_supervisor: Chen Hajaj }
     - { name: Ran Dubin, year: 2017, institution: Ben-Gurion University, co_supervisor: Ofer Hadar }
+    # Graduation years not confirmed yet: add  year: YYYY  when known
+    - { name: Harel Berger, institution: Ariel University }
+    - { name: Avi Treistman, institution: Ariel University }
   msc:
     - { name: Matan Klein, year: 2026, institution: Ariel University, co_supervisor: Ran Dubin, topic: Network classification using GNNs }
     - { name: Adi Lichy, year: 2024, institution: Ariel University, co_supervisor: Chen Hajaj }

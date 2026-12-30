@@ -65,13 +65,13 @@ description: "Ariel Cyber Innovation Center, Amit Dvir's lab at Ariel University
     <div class="alumni-grid">
       <div>
         <h3 class="group-heading">Ph.D. <span class="chip-count">{{ s.alumni.phd.size }}</span></h3>
-        <ul class="alumni">{% for a in s.alumni.phd %}<li><strong>{{ a.name }}</strong> <span>{{ a.year }}, {{ a.institution }}</span></li>{% endfor %}</ul>
+        <ul class="alumni">{% for a in s.alumni.phd %}<li><strong>{{ a.name }}</strong> <span>{% if a.year %}{{ a.year }}, {% endif %}{{ a.institution }}</span></li>{% endfor %}</ul>
         <h3 class="group-heading">Postdoc <span class="chip-count">{{ s.alumni.postdoc.size }}</span></h3>
-        <ul class="alumni">{% for a in s.alumni.postdoc %}<li><strong>{{ a.name }}</strong> <span>{{ a.year }}, {{ a.institution }}</span></li>{% endfor %}</ul>
+        <ul class="alumni">{% for a in s.alumni.postdoc %}<li><strong>{{ a.name }}</strong> <span>{% if a.year %}{{ a.year }}, {% endif %}{{ a.institution }}</span></li>{% endfor %}</ul>
       </div>
       <div>
         <h3 class="group-heading">M.Sc. <span class="chip-count">{{ s.alumni.msc.size }}</span></h3>
-        <ul class="alumni">{% for a in s.alumni.msc %}<li><strong>{{ a.name }}</strong> <span>{{ a.year }}, {{ a.institution }}</span></li>{% endfor %}</ul>
+        <ul class="alumni">{% for a in s.alumni.msc %}<li><strong>{{ a.name }}</strong> <span>{% if a.year %}{{ a.year }}, {% endif %}{{ a.institution }}</span></li>{% endfor %}</ul>
       </div>
     </div>
   </section>
