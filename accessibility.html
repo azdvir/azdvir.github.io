@@ -13,7 +13,7 @@ description: "Accessibility statement for Amit Dvir's website: what was done, kn
 
   <div class="prose">
     <h2>Standard</h2>
-    <p>The site aims to meet level AA of the Web Content Accessibility Guidelines (WCAG) 2.2. The Israeli standard, IS 5568, is based on an earlier version of the same guidelines.</p>
+    <p>The site aims to meet Israeli Standard SI 5568 at level AA, as set out in the Equal Rights for Persons with Disabilities (Service Accessibility Adjustments) Regulations, 2013. The standard is based on the Web Content Accessibility Guidelines (WCAG) 2.0. The site was also tested against the newer WCAG 2.2, level AA.</p>
 
     <h2>What was done</h2>
     <ul>
@@ -25,19 +25,23 @@ description: "Accessibility statement for Amit Dvir's website: what was done, kn
       <li>The publications chart has a text version for screen readers, and every paper in it is also in the <a href="{{ '/publications/' | relative_url }}">full list of publications</a>.</li>
     </ul>
 
+    <h2>Documents</h2>
+    <p>The PDF version of the CV has marked headings and lists, a title and a document language, so that screen readers can navigate it. Most of its content is also on the <a href="{{ '/cv/' | relative_url }}">CV</a> and <a href="{{ '/publications/' | relative_url }}">publications</a> pages.</p>
+
     <h2>Known limitations</h2>
     <ul>
-      <li>The PDF version of the CV may not be fully accessible. The same information is available on the <a href="{{ '/cv/' | relative_url }}">CV page</a>.</li>
       <li>Papers and other sites linked from here belong to other organisations, and their accessibility may differ.</li>
       <li>The site was checked with automated tests and a keyboard. It has not been audited by an accessibility expert.</li>
     </ul>
 
-    <h2>Report a problem</h2>
+    <h2>Report a problem or ask for an adjustment</h2>
     <p>If something on this site is hard to use, or you need information in another format, please contact {{ p.name }}
       by email at <a href="mailto:{{ p.email }}?subject=Website%20accessibility">{{ p.email }}</a>
       or by phone at <a href="tel:{{ site.data.cv.contact.phone_work | remove: '-' }}">{{ site.data.cv.contact.phone_work }}</a>.
       It helps to mention the page, what you were trying to do, and the browser or assistive technology you use.</p>
 
-    <p><small>Last reviewed: December 2026.</small></p>
+    <p>You can also contact the {{ p.affiliation }} accessibility coordinator at <a href="mailto:merkaztmicha@ariel.ac.il">merkaztmicha@ariel.ac.il</a> or <a href="tel:+97239066219">+972-3-9066219</a>, or read the <a href="https://www.ariel.ac.il/wp/acc/" hreflang="he">university's accessibility arrangements (in Hebrew)</a>, including access to the campus.</p>
+
+    <p><small>Last updated: 30 December 2026.</small></p>
   </div>
 </article>
