@@ -18,12 +18,11 @@ alumni:
     - { name: Nadav Schweitzer, year: 2022, institution: Ariel University, co_supervisor: Ariel Stulman (JCT) }
   phd:
     - { name: Eyal Berliner, year: 2025, institution: Ariel University, co_supervisor: Shraga Shoval }
+    - { name: Avi Treistman, year: 2023, institution: Ariel University }
     - { name: Aviram Zilberman, year: 2022, institution: Ariel University, co_supervisor: Yoram Haddad (JCT) }
     - { name: Or Haim Anidjar, year: 2022, institution: Ariel University, co_supervisor: Chen Hajaj }
     - { name: Harel Berger, year: 2022, institution: Ariel University }
     - { name: Ran Dubin, year: 2017, institution: Ben-Gurion University, co_supervisor: Ofer Hadar }
-    # Graduation year not confirmed yet: add  year: YYYY  when known
-    - { name: Avi Treistman, institution: Ariel University }
   msc:
     - { name: Matan Klein, year: 2026, institution: Ariel University, co_supervisor: Ran Dubin, topic: Network classification using GNNs }
     - { name: Adi Lichy, year: 2024, institution: Ariel University, co_supervisor: Chen Hajaj }
